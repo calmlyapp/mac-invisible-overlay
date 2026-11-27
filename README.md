@@ -1,6 +1,6 @@
 # mac-invisible-overlay
 
-A ~80-line Swift sample of a **floating macOS window that screen sharing can't see**: the core technique behind AI meeting and interview copilots like Cluely, Parakeet AI and [Calmly](https://calmly-site.pages.dev).
+A ~80-line Swift sample of a **floating macOS window that screen sharing can't see**: the core technique behind AI meeting and interview copilots like Cluely, Parakeet AI and [Calmly](https://www.calmly.website).
 
 - Hidden from Zoom, Google Meet and Teams screen sharing, screen recorders and `screencapture`
 - Floats above other windows, on every Space and over full-screen apps
@@ -36,7 +36,7 @@ window.sharingType = .none
 
 ## Want the finished app?
 
-[Calmly](https://calmly-site.pages.dev) is built on this technique. It listens to your interview, answers the moment the question ends, and solves what's on your screen. The app itself isn't open source; this sample is.
+[Calmly](https://www.calmly.website) is built on this technique. It listens to your interview, answers the moment the question ends, and solves what's on your screen. The app itself isn't open source; this sample is.
 
 See also: [awesome-ai-interview-copilots](https://github.com/Andrew-2120042/awesome-ai-interview-copilots), a list of open-source and paid interview copilots.
 
